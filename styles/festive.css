@@ -1,0 +1,17 @@
+#rsFest {margin:6px auto 0;width:min(98%,1500px);background:silver;border:2px outset white;box-sizing:border-box;font:12px Tahoma,sans-serif;color:black}
+#rsFest .scene {position:relative;overflow:hidden;background:linear-gradient(#050f3d,#163676 65%,#8eb6ec);height:145px;border:2px inset silver;color:white}
+#rsFest canvas {position:absolute;width:100%;height:100%;image-rendering:pixelated;inset:0}
+#rsFest .message {position:absolute;top:31px;left:max(90px,9%);max-width:54%;text-shadow:2px 2px #07133b;font:bold clamp(18px,2.1vw,30px) monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rsFest .message small {display:block;font:14px Tahoma,sans-serif;margin-top:4px}
+#rsFest .timer {position:absolute;right:3%;top:29px;background:#061238ee;border:2px solid #c5dcff;padding:7px 12px;text-align:center;font:bold 13px monospace}
+#rsFest output {display:block;font:bold 21px monospace;color:#ffdb58;margin-top:3px}
+#rsFest .flake {position:absolute;top:-6px;background:white;animation:rsFall linear infinite;pointer-events:none}
+@keyframes rsFall {to{transform:translate(24px,165px)}}
+@media(max-width:720px){
+ #rsFest .message{left:10px;top:18px;max-width:96%;font-size:17px}
+ #rsFest .message small{display:none}
+ #rsFest .timer{top:45px;right:6px;padding:3px;font-size:11px}
+ #rsFest output{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){#rsFest .flake{animation:none}}
+@media print{#rsFest{display:none}}
