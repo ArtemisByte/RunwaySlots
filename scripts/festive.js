@@ -75,7 +75,7 @@
     if(now>=end || now<start){
       clearInterval(clock);observer.disconnect();panel.remove();return;
     }
-    const greeting=now>=midnight?'Happy New Year':now<Date.UTC(2026,11,27)?'Merry Christmas':'Season’s greetings';
+    const greeting=now>=midnight?'Happy New Year':now<Date.UTC(2026,11,27)?'Seasonal Greetings to All':'Season’s greetings';
     get('.message span').textContent=greeting+'!';
     const s=Math.ceil((midnight-now)/1000);
     get('.timer span').textContent=s>0?'New Year 2027 · UTC':'Welcome aboard';
